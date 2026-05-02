@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-inverse-primary: #a4c9ff;
+  --color-secondary-container: #83f5c6;
+  --color-inverse-surface: #2e3035;
+  --color-on-secondary-fixed-variant: #00513a;
+  --color-on-tertiary-fixed-variant: #703800;
+  --color-on-primary: #ffffff;
+  --color-secondary: #006c4e;
+  --color-on-tertiary-container: #ffceac;
+  --color-surface: #f8f9ff;
+  --color-secondary-fixed-dim: #68dbae;
+  --color-on-tertiary-fixed: #2f1400;
+  --color-surface-variant: #e1e2e9;
+  --color-on-secondary-container: #007151;
+  --color-surface-container-high: #e7e8ee;
+  --color-outline-variant: #c2c6d2;
+  --color-on-secondary: #ffffff;
+  --color-on-primary-container: #c1d9ff;
+  --color-surface-tint: #1960a6;
+  --color-on-primary-fixed-variant: #004883;
+  --color-tertiary-fixed: #ffdcc4;
+  --color-primary: #004782;
+  --color-surface-bright: #f8f9ff;
+  --color-on-secondary-fixed: #002115;
+  --color-primary-fixed-dim: #a4c9ff;
+  --color-error: #ba1a1a;
+  --color-secondary-fixed: #86f8c9;
+  --color-background: #f8f9ff;
+  --color-on-error: #ffffff;
+  --color-primary-fixed: #d4e3ff;
+  --color-on-error-container: #93000a;
+  --color-surface-dim: #d9dae0;
+  --color-on-background: #191c20;
+  --color-surface-container: #ededf4;
+  --color-on-surface-variant: #424751;
+  --color-outline: #727782;
+  --color-tertiary-fixed-dim: #ffb781;
+  --color-surface-container-highest: #e1e2e9;
+  --color-inverse-on-surface: #eff0f7;
+  --color-on-primary-fixed: #001c39;
+  --color-error-container: #ffdad6;
+  --color-surface-container-lowest: #ffffff;
+  --color-primary-container: #185fa5;
+  --color-on-tertiary: #ffffff;
+  --color-surface-container-low: #f2f3fa;
+  --color-tertiary: #6f3800;
+  --color-on-surface: #191c20;
+  --color-tertiary-container: #924b00;
+
+  --font-label-medium: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-app-title: "Inter", sans-serif;
+  --font-heading: "Inter", sans-serif;
+
+  --spacing-gutter: 16px;
+  --spacing-lg: 24px;
+  --spacing-xs: 4px;
+  --spacing-base: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-margin-mobile: 16px;
+  --spacing-xl: 32px;
+}
+
+.dark {
+  --color-surface: #111318;
+  --color-background: #111318;
+  --color-on-background: #e2e2e9;
+  --color-on-surface: #e2e2e9;
+  --color-surface-container-lowest: #191c21;
+  --color-surface-container-low: #1d2026;
+  --color-surface-container: #21242a;
+  --color-surface-container-high: #2b2f36;
+  --color-surface-container-highest: #363a42;
+  --color-outline: #8c9199;
+  --color-outline-variant: #42474e;
+  --color-on-surface-variant: #c2c7cf;
+  --color-primary: #a4c9ff;
+  --color-on-primary: #00315b;
+  --color-primary-container: #004881;
+  --color-on-primary-container: #d6e3ff;
+  --color-secondary: #68dbae;
+  --color-on-secondary: #003827;
+  --color-secondary-container: #00513a;
+  --color-on-secondary-container: #86f8c9;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body antialiased;
+  }
+}
+
+@layer components {
+  .glass {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .task-item {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
